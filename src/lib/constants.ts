@@ -1,0 +1,37 @@
+export const STORE_CONFIG = {
+  name: "Al-Burhan",
+  fullName: "Al-Burhan Luxury Attar & Apparel",
+  tagline: "Authentic Islamic Caps, Alcohol-Free Attars, Rumal & Premium Kashmiri Shawls",
+  whatsappNumber: "923342221093",
+  displayPhone: "+92 334 2221093",
+  email: "ali.zafar.dev11@gmail.com",
+  address: "Main Boulevard, Gulberg III, Lahore, Punjab, Pakistan",
+  city: "Lahore",
+  country: "Pakistan",
+  currencySymbol: "Rs.",
+  freeShippingThreshold: 3000,
+  shippingFee: 250,
+  googleMapsEmbedUrl:
+    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3401.488349542867!2d74.34351337626941!3d31.510708647573515!2m3!1f0!1f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3919045a27891b97%3A0x8f3bb77b819f79b0!2sGulberg%20III%2C%20Lahore%2C%20Punjab!5e0!3m2!1sen!2spk!4v1700000000000!5m2!1sen!2spk",
+};
+
+export const PAKISTAN_CITIES = [
+  "Lahore",
+  "Karachi",
+  "Islamabad",
+  "Rawalpindi",
+  "Faisalabad",
+  "Peshawar",
+  "Multan",
+  "Quetta",
+  "Sialkot",
+  "Gujranwala",
+  "Hyderabad",
+  "Bahawalpur",
+  "Sargodha",
+  "Abbottabad",
+  "Mardan",
+  "Sukkur",
+  "Wah Cantt",
+  "Other City in Pakistan",
+];
